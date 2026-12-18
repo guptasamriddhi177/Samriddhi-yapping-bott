@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: samriddhi-yapping-bot
+    runtime: docker
+    plan: free
+    envVars:
+      - key: SLACK_BOT_TOKEN
+        sync: false
+      - key: SLACK_SIGNING_SECRET
+        sync: false

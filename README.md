@@ -1,24 +1,77 @@
-# Samriddhi-yapping-bot ☕
+# Samriddhi Yapping Bot
 
-A small Slack bot for the `#samriddhi-yapping` channel, built with TypeScript and Slack Bolt.
+Because Slack could use a little more yapping.
 
-## Deploy from a phone (no terminal required)
+So basically, this is my little Slack bot project. The idea is pretty simple: make something that adds a bit of personality to an otherwise boring workspace. Think coffee conversations, random replies, and eventually a bot you can actually yap with.
 
-1. Upload these project files to a GitHub repository (the files must be at the repository root).
-2. Open https://render.com/ in your browser and sign in with GitHub.
-3. Choose **New → Blueprint** and select this repository. Render reads `render.yaml` and creates the service.
-4. In the Render service dashboard, open **Environment** and add:
-   - `SLACK_BOT_TOKEN` — your Slack Bot User OAuth Token (`xoxb-...`)
-   - `SLACK_SIGNING_SECRET` — from Slack app Basic Information → App Credentials
-5. Save; Render will build and deploy the bot. Copy the service URL, e.g. `https://your-service.onrender.com`.
-6. In Slack API app settings, open **Event Subscriptions** → Enable Events.
-7. Set Request URL to `https://your-service.onrender.com/slack/events`. Bolt handles Slack's URL verification.
-8. Subscribe to bot events `app_mention` and `message.channels`, then save.
-9. In **OAuth & Permissions**, add scopes `chat:write`, `app_mentions:read`, and `channels:history`, then reinstall the app to your workspace.
-10. In your Slack channel, invite the bot with `/invite @Samriddhi-yapping-bot` and mention it or try hello/coffee/help.
+It's still a work in progress, but hey, we all start somewhere.
 
-## Important
-- Never commit `.env` or publish bot tokens/signing secrets.
-- Keep the bot token and signing secret private. If either was exposed, rotate it in Slack.
-- Free hosting may sleep or have limits, so it may not respond instantly at all times.
-- This deploy flow uses Render; it is not automatically deployed until you connect the GitHub repo and add secrets in Render.
+## What it does rn
+
+Nothing too crazy yet, but here's what works:
+
+- **Hello:** Say hello and it'll say it back.
+- **Coffee:** Mention coffee and get a coffee-related response.
+- **Help:** Ask for help and it'll tell you what it can do.
+- **Mentions:** Tag the bot and it'll reply to you in a thread.
+
+Pretty basic for now. More features are definitely on the way.
+
+## Built with
+
+- TypeScript
+- Node.js
+- Slack Bolt
+- Slack API
+- dotenv
+
+## Wanna run it yourself?
+
+Sure, here's how.
+
+### 1. Clone the repo
+
+    git clone https://github.com/guptasamriddhi177/Samriddhi-yapping-bott.git
+    cd Samriddhi-yapping-bott
+
+### 2. Install everything
+
+    npm install
+
+### 3. Add your environment variables
+
+Create a `.env` file in the root folder and add:
+
+    SLACK_BOT_TOKEN=your_bot_token
+    SLACK_SIGNING_SECRET=your_signing_secret
+    PORT=3000
+
+Obviously, replace the placeholders with your actual credentials. And please don't push your `.env` file to GitHub. Keep those secrets private.
+
+### 4. Run the bot
+
+    npm start
+
+And you're good to go.
+
+## What's the plan?
+
+I want to turn this into more of a coffee-shop-style bot with stuff like:
+
+- Random coffee messages
+- AI-powered conversations
+- A place to dump your random thoughts
+- Rant mode
+- Mood check-ins
+- Random quotes
+- More fun interactions
+
+These are ideas for upcoming updates, not features that are already working.
+
+## The whole point
+
+I didn't want to make another bot that just sits there waiting for commands and gives boring replies. I want this one to have some personality.
+
+It's a small project rn, but there's definitely more I wanna do with it.
+
+Made by Samriddhi.
